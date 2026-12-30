@@ -1,1 +1,37 @@
 /* your code */
+  body {
+            background-color: #f5f5f5;
+            font-family: Arial, sans-serif;
+        }
+
+        table {
+            width: 80%;
+            margin: 30px auto;
+            border-collapse: collapse;
+            background-color: white;
+        }
+
+        caption {
+            font-size: 24px;
+            font-weight: bold;
+            padding: 15px;
+        }
+
+        th, td {
+            border: 1px solid #ddd;
+            padding: 12px;
+            text-align: center;
+        }
+
+        thead {
+            background-color: #263b5e;
+            color: white;
+        }
+
+        tbody tr:nth-child(even) {
+            background-color: #e1cfcf;
+        }
+
+        tbody tr:hover {
+            background-color: #4285c3;
+        }
